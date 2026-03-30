@@ -1,0 +1,6 @@
+{
+  "graphs": {
+    "job_hunter": "./app/graph/graph.py:graph"
+  },
+  "env": ".env"
+}

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+data/job_hunter.db
+uv.lock
+.env
+.uv-cache/
+.idea/
+.vscode/
+.agent-browser/
+.DS_Store/
+.DS_Store
